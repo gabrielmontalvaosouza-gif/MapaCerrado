@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
       nome: 'Goiânia',
       top: 35,
       left: 75,
-      imagem: 'imagens/GOIANIA.jpg',
+      imagem: 'imagens/Goiania.jpg',
       pontosInternos: [
         {
           nome: 'Parque Vaca Braba',
@@ -479,3 +479,4 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 700);
   });
 });
+
